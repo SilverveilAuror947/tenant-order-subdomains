@@ -1,0 +1,19 @@
+# tenant-order-subdomains
+
+> Provision paid-order tenant hostnames and receipt uploads through one Infrai client.
+
+## What this repository proves
+
+User outcome: Turns a paid checkout into a tenant hostname, fulfillment state, and signed receipt upload.
+Use case: tenant checkout provisioning
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_order_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
